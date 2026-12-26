@@ -10,15 +10,15 @@
 
 </div>
 
-## Download v0.1.4
+## Download v0.2.7
 
 | Plattform | Paket | Nach dem Entpacken |
 | --- | --- | --- |
-| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.1.4/Frontier-v0.1.4-Windows-x64.zip) | `Frontier/Frontier.exe` |
-| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.1.4/Frontier-v0.1.4-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
-| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.1.4/Frontier-v0.1.4-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
+| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/Frontier-v0.2.7-Windows-x64.zip) | `Frontier/Frontier.exe` |
+| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/Frontier-v0.2.7-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
+| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/Frontier-v0.2.7-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
 
-[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.1.4/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
+[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
 
 ## Eure erste Runde
 
@@ -30,17 +30,12 @@ Das Paket vollständig entpacken. Eine Person wählt **LAN eröffnen**, die ande
 | **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
 | ![Deepfall](docs/media/deepfall.png) | ![Die Brut](docs/media/brut.png) |
 
-## Changelog · v0.1.4
+## Changelog · v0.2.7
 
-Spieltempo und Bauhilfen
+Gemeinsame Forschung auf Deepfall
 
-- Der Host wählt im Einsatz normales, doppeltes oder dreifaches Tempo. Die ganze Crew sieht die Einstellung.
-- Ein Klick auf einen Gegner zeigt Lebenspunkte, Typ und aktive Effekte. Ein Klick auf den eigenen Standardturm öffnet die vier Ausbauten.
-- Auf Nexus zeigt die Bauvorschau Laufzeit und Zeit unter Feuer. Rechtsklick erstattet in der Bauphase eigene Bauten samt Ausbau.
-- Die Doppelwelle bleibt bis zur Abwahl aktiv. Die letzte und die nächste persönliche Wellenprämie stehen oben links.
-- In Deepfall zeigt die Anzeige Erträge aus Abbau, Gebäuden und Konvois. Entf reißt tagsüber eigene Gebäude in Baureichweite gegen anteilige Erstattung ab.
-- Ziehen mit der rechten Maustaste dreht die Kamera. Esc schließt das oberste Menü.
-- Deck und Einsätze haben eigene Musik. F10 öffnet den Musikregler.
-- Alle Spieler und der Server benötigen Protokoll 28.
+- Öffnet nach der ersten überstandenen Nacht die Forschung mit F5. Vergleicht vier Zweige. Der Host wählt am Tag für 30 E einen Zweig für den gesamten Einsatz.
+- Industrie beschleunigt die Raffinerien, Verteidigung verstärkt Schutzfelder, Robotik beliefert leere Materiallager und Alien-Technologie erhöht die Energieausbeute beim Aufbrechen einer Geode.
+- Eure Wahl bleibt beim Speichern und Wiederbeitreten erhalten. Für gemeinsame Partien benötigen alle Protokoll 40.
 
 [Alle Änderungen ansehen](https://dukynuky.github.io/frontier-releases/#neu)
