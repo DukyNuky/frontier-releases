@@ -22,7 +22,7 @@
 
 ## Eure erste Runde
 
-Das Paket vollständig entpacken. Eine Person wählt **LAN eröffnen**, die anderen **LAN-Spiele suchen**. Auf dem Mutterschiff legt ihr Rollen und Mission fest. Sobald alle Gäste bereit sind, startet der Host. **Solo starten** funktioniert auch offline.
+Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Eine Person wählt **LAN eröffnen**, die anderen **LAN-Spiele suchen**. Auf dem Mutterschiff legt ihr Rollen und Mission fest. Sobald alle Gäste bereit sind, startet der Host. **Solo starten** funktioniert auch offline.
 
 | Mutterschiff · die Crew trifft sich | Nexus · der Schwarm läuft in die Falle |
 |---|---|
