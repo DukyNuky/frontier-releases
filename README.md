@@ -26,9 +26,9 @@ Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Ei
 
 | Mutterschiff · die Crew trifft sich | Nexus · der Schwarm läuft in die Falle |
 |---|---|
-| ![Kommandodeck](docs/media/deck.png) | ![Nexus](docs/media/nexus.png) |
+| ![Kommandodeck mit Hologramm von Deepfall und Missionswahl](docs/media/mutterschiff.jpg) | ![Käfer auf einem umgeleiteten Weg zwischen Elementtürmen in der Nexus-Arena](docs/media/nexus.jpg) |
 | **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
-| ![Deepfall](docs/media/deepfall.png) | ![Die Brut](docs/media/brut.png) |
+| ![Flammenwerfer und Geschütze verteidigen den Reaktor in Nacht 15](docs/media/deepfall.jpg) | ![Die Brutkönigin erreicht das Schutzfeld der Basis](docs/media/brut.jpg) |
 
 ## Changelog · v0.2.20
 
