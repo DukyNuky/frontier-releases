@@ -10,15 +10,15 @@
 
 </div>
 
-## Download v0.2.14
+## Download v0.2.20
 
 | Plattform | Paket | Nach dem Entpacken |
 | --- | --- | --- |
-| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/Frontier-v0.2.14-Windows-x64.zip) | `Frontier/Frontier.exe` |
-| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/Frontier-v0.2.14-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
-| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/Frontier-v0.2.14-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
+| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.20/Frontier-v0.2.20-Windows-x64.zip) | `Frontier/Frontier.exe` |
+| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.20/Frontier-v0.2.20-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
+| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.20/Frontier-v0.2.20-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
 
-[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
+[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.20/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
 
 ## Eure erste Runde
 
@@ -30,13 +30,12 @@ Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Ei
 | **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
 | ![Deepfall](docs/media/deepfall.png) | ![Die Brut](docs/media/brut.png) |
 
-## Changelog · v0.2.14
+## Changelog · v0.2.20
 
-Landschaften und Verteidigung auf Deepfall
+Bedienung · Schaltflächen
 
-- Pilzwälder, Glutbrüche, Basalt und Kristallhöhlen bilden größere Regionen mit weichen Übergängen. Bekannte Wege und Fundorte bleiben erhalten.
-- Ein Leitstrahl kündigt den Orbitalschlag an. Beim Auftreffen gehen Licht, Staub und Glut in eine Druckwelle über.
-- Tesla, Schildgenerator und Artillerie haben neue Modelle mit Kupferspulen, Projektorklauen und einem beweglichen Geschützaufbau.
-- Für LAN-Partien brauchen alle die gleiche Version. Spielstände aus 0.2.13 werden übernommen.
+- Deck, Einsätze und Einstellungen verwenden die Schaltflächen aus dem Hauptmenü. Die aktive Auswahl erkennst du am seitlichen Licht und am langen Leuchtstreifen.
+- Start und Phasenwechsel sind goldgelb hervorgehoben. Gesperrte Aktionen bleiben abgedunkelt.
+- Ein Doppelklick auf Deepfall starten beendet nicht mehr versehentlich den ersten Tag, wenn die Karte länger lädt.
 
 [Alle Änderungen ansehen](https://dukynuky.github.io/frontier-releases/#neu)
