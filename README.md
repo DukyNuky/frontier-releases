@@ -10,15 +10,15 @@
 
 </div>
 
-## Download v0.2.7
+## Download v0.2.14
 
 | Plattform | Paket | Nach dem Entpacken |
 | --- | --- | --- |
-| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/Frontier-v0.2.7-Windows-x64.zip) | `Frontier/Frontier.exe` |
-| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/Frontier-v0.2.7-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
-| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/Frontier-v0.2.7-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
+| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/Frontier-v0.2.14-Windows-x64.zip) | `Frontier/Frontier.exe` |
+| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/Frontier-v0.2.14-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
+| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/Frontier-v0.2.14-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
 
-[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.7/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
+[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.14/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
 
 ## Eure erste Runde
 
@@ -30,12 +30,13 @@ Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Ei
 | **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
 | ![Deepfall](docs/media/deepfall.png) | ![Die Brut](docs/media/brut.png) |
 
-## Changelog · v0.2.7
+## Changelog · v0.2.14
 
-Gemeinsame Forschung auf Deepfall
+Landschaften und Verteidigung auf Deepfall
 
-- Öffnet nach der ersten überstandenen Nacht die Forschung mit F5. Vergleicht vier Zweige. Der Host wählt am Tag für 30 E einen Zweig für den gesamten Einsatz.
-- Industrie beschleunigt die Raffinerien, Verteidigung verstärkt Schutzfelder, Robotik beliefert leere Materiallager und Alien-Technologie erhöht die Energieausbeute beim Aufbrechen einer Geode.
-- Eure Wahl bleibt beim Speichern und Wiederbeitreten erhalten. Für gemeinsame Partien benötigen alle Protokoll 40.
+- Pilzwälder, Glutbrüche, Basalt und Kristallhöhlen bilden größere Regionen mit weichen Übergängen. Bekannte Wege und Fundorte bleiben erhalten.
+- Ein Leitstrahl kündigt den Orbitalschlag an. Beim Auftreffen gehen Licht, Staub und Glut in eine Druckwelle über.
+- Tesla, Schildgenerator und Artillerie haben neue Modelle mit Kupferspulen, Projektorklauen und einem beweglichen Geschützaufbau.
+- Für LAN-Partien brauchen alle die gleiche Version. Spielstände aus 0.2.13 werden übernommen.
 
 [Alle Änderungen ansehen](https://dukynuky.github.io/frontier-releases/#neu)
