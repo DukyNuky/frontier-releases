@@ -10,15 +10,15 @@
 
 </div>
 
-## Download v0.2.41
+## Download v0.3.0
 
 | Plattform | Paket | Nach dem Entpacken |
 | --- | --- | --- |
-| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.41/Frontier-v0.2.41-Windows-x64.zip) | `Frontier/Frontier.exe` |
-| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.41/Frontier-v0.2.41-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
-| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.41/Frontier-v0.2.41-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
+| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/Frontier-v0.3.0-Windows-x64.zip) | `Frontier/Frontier.exe` |
+| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/Frontier-v0.3.0-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
+| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/Frontier-v0.3.0-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
 
-[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.2.41/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
+[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
 
 ## Eure erste Runde
 
@@ -26,20 +26,21 @@ Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Ei
 
 | Mutterschiff · die Crew trifft sich | Nexus · der Schwarm läuft in die Falle |
 |---|---|
-| ![Zehn Piloten verteilen sich auf den Gang und die neun Räume rund um den Aufzug.](docs/media/unterdeck-crew.jpg) | ![Zehn nummerierte Schluchten münden ins Reaktordeck. Am orange leuchtenden Westtor greift der Wächter an.](docs/media/reaktordeck-angriff.jpg) |
+| ![Zehn Piloten verteilen sich auf den Gang und die neun Räume rund um den Aufzug.](docs/media/unterdeck-crew.jpg) | ![Käfer greifen die Arena von zwei Seiten an. Ein Blitzturm trifft den ersten Angreifer am rechten Tor.](docs/media/nexus-angriff.jpg) |
 | **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
-| ![Flammenwerfer und Geschütze verteidigen den Reaktor in Nacht 15](docs/media/deepfall.jpg) | ![Die Brutkönigin erreicht das Schutzfeld der Basis](docs/media/brut.jpg) |
+| ![Eine Artillerie erscheint als grünes Hologramm neben der Basis. Zwei Ringe zeigen Reichweite und Mindestabstand.](docs/media/deepfall.jpg) | ![Die Brutkönigin erreicht in Nacht 15 die Basis. Geschütze und Flammenwerfer feuern.](docs/media/brut.jpg) |
 
-## Changelog · v0.2.41
+## Changelog · v0.3.0
 
-Neue Brücke, PRISMA und zehn Tore auf Nexus
+Mehr Spiel, weniger Oberfläche
 
-- Klickt unten neben „Starten“ auf euer Ziel, um Karte, Dauer und Schwierigkeit zu wählen. Bei Deepfall und PRISMA wählt ihr dort auch eure Rolle.
-- M öffnet den Schiffsplan mit Einsatz, Ausbau und Profil. Zurück und Esc gehen jeweils einen Schritt zurück.
-- Oben rechts findet ihr unter der Bereitschaftsanzeige die Crew und ihren Auftrag. Im LAN stimmt ihr direkt in der Missionswahl ab.
-- Mit R fahrt ihr zu den neun Räumen im Unterdeck. Probiert im Simulator die erste Nacht auf Deepfall aus.
-- Auf PRISMA schürft ihr Kristalle, spezialisiert eure Rolle und verteidigt eure Festungen gegen Bossangriffe.
-- Auf Nexus verteidigt jeder Pilot eine Schlucht. Käfer, die durchbrechen, fangt ihr gemeinsam am Reaktor ab.
-- Für LAN-Partien brauchen alle Piloten und der Server dieselbe Version mit Protokoll 61.
+- Die Anzeigen im Einsatz sind deutlich kleiner. In Deepfall bleiben bei Full HD mehr als neun Zehntel des Bildes frei. Hinweise, Netzstatus und Konvoi erscheinen erst, wenn ihr sie braucht.
+- Das neue Baumenü unten rechts zeigt jedes Gebäude als Bild mit Taste und Preis. Zeigt mit der Maus darauf, um Wirkung und Strombedarf zu lesen.
+- Klickt ein Gebäude an, um Ausbau, Reparatur, Zielwahl und Abriss im selben Menü zu finden. Vor dem Bauen seht ihr das Modell als Hologramm.
+- Bauaufträge gelten auch außerhalb der Reichweite, eure Drohne fliegt selbst hin. Drohnen und Mechs bewegen sich frei statt entlang des Rasters.
+- Neue Grafik mit Wolkenschatten, Wasser, Glanzlichtern und weichem Licht. Mit F8 wechselt ihr zur alten Grafik.
+- Ein bis zehn Spieler reisen durch die Galaktische Kampagne. Dazu kommen Mutatoren und zehn Schwierigkeitsstufen.
+- 14 weitere Einsätze von Kraitos bis Singularity sind als Frühfassung dabei. Ihr steuert sie über Bedientafeln, 3D-Karten folgen.
+- Ältere Spielstände werden übernommen. Für LAN-Partien brauchen alle Piloten und der Server dieselbe Version mit Protokoll 78.
 
 [Alle Änderungen ansehen](https://dukynuky.github.io/frontier-releases/#neu)
