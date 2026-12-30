@@ -10,15 +10,15 @@
 
 </div>
 
-## Download v0.3.0
+## Download v0.3.1
 
 | Plattform | Paket | Nach dem Entpacken |
 | --- | --- | --- |
-| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/Frontier-v0.3.0-Windows-x64.zip) | `Frontier/Frontier.exe` |
-| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/Frontier-v0.3.0-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
-| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/Frontier-v0.3.0-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
+| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/Frontier-v0.3.1-Windows-x64.zip) | `Frontier/Frontier.exe` |
+| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/Frontier-v0.3.1-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
+| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/Frontier-v0.3.1-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
 
-[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.0/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
+[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
 
 ## Eure erste Runde
 
@@ -30,17 +30,13 @@ Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Ei
 | **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
 | ![Eine Artillerie erscheint als grünes Hologramm neben der Basis. Zwei Ringe zeigen Reichweite und Mindestabstand.](docs/media/deepfall.jpg) | ![Die Brutkönigin erreicht in Nacht 15 die Basis. Geschütze und Flammenwerfer feuern.](docs/media/brut.jpg) |
 
-## Changelog · v0.3.0
+## Changelog · v0.3.1
 
-Mehr Spiel, weniger Oberfläche
+Deepfall · Außenposten bis zur ersten Bossnacht
 
-- Die Anzeigen im Einsatz sind deutlich kleiner. In Deepfall bleiben bei Full HD mehr als neun Zehntel des Bildes frei. Hinweise, Netzstatus und Konvoi erscheinen erst, wenn ihr sie braucht.
-- Das neue Baumenü unten rechts zeigt jedes Gebäude als Bild mit Taste und Preis. Zeigt mit der Maus darauf, um Wirkung und Strombedarf zu lesen.
-- Klickt ein Gebäude an, um Ausbau, Reparatur, Zielwahl und Abriss im selben Menü zu finden. Vor dem Bauen seht ihr das Modell als Hologramm.
-- Bauaufträge gelten auch außerhalb der Reichweite, eure Drohne fliegt selbst hin. Drohnen und Mechs bewegen sich frei statt entlang des Rasters.
-- Neue Grafik mit Wolkenschatten, Wasser, Glanzlichtern und weichem Licht. Mit F8 wechselt ihr zur alten Grafik.
-- Ein bis zehn Spieler reisen durch die Galaktische Kampagne. Dazu kommen Mutatoren und zehn Schwierigkeitsstufen.
-- 14 weitere Einsätze von Kraitos bis Singularity sind als Frühfassung dabei. Ihr steuert sie über Bedientafeln, 3D-Karten folgen.
-- Ältere Spielstände werden übernommen. Für LAN-Partien brauchen alle Piloten und der Server dieselbe Version mit Protokoll 78.
+- Die Brücke empfiehlt Deepfall zum Einstieg. Die 14 Frühfassungen stehen in einer eigenen Liste.
+- In der Dämmerung zeigen Spuren am Boden, aus welcher Richtung die Schwärme anrücken. Eine vorgelagerte Mauer kann den Säureschuss der Brutkönigin abfangen.
+- Ab Tag 3 fördern geschützte Bohrer an entfernten Erzfeldern alle 40 Sekunden ein Tiefenerz für 20 Energie. Der Preis für den Tagebau bleibt davon unberührt.
+- Ältere Spielstände bleiben ladbar. Im LAN brauchen alle Piloten und der Server Protokoll 79.
 
 [Alle Änderungen ansehen](https://dukynuky.github.io/frontier-releases/#neu)
