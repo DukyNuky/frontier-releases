@@ -10,33 +10,34 @@
 
 </div>
 
-## Download v0.3.1
+## Download v0.4.0
 
 | Plattform | Paket | Nach dem Entpacken |
 | --- | --- | --- |
-| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/Frontier-v0.3.1-Windows-x64.zip) | `Frontier/Frontier.exe` |
-| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/Frontier-v0.3.1-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
-| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/Frontier-v0.3.1-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
+| Windows 64 Bit | [Windows herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.4.0/Frontier-v0.4.0-Windows-x64.zip) | `Frontier/Frontier.exe` |
+| Linux 64 Bit | [Linux herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.4.0/Frontier-v0.4.0-LinuxClient-x64.tar.gz) | `LinuxClient/Frontier.x86_64` |
+| Linux-Server | [Dedizierten Server herunterladen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.4.0/Frontier-v0.4.0-Linux-x64.tar.gz) | `Linux/FrontierServer.x86_64` |
 
-[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.3.1/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
+[SHA256-Prüfsummen](https://github.com/DukyNuky/frontier-releases/releases/download/v0.4.0/SHA256SUMS) · Im Spiel unter **Updates** nach neuen Versionen suchen.
 
 ## Eure erste Runde
 
 Das Paket vollständig entpacken. Im Hauptmenü öffnen alle **Mehrspieler**. Eine Person wählt **LAN eröffnen**, die anderen **LAN-Spiele suchen**. Auf dem Mutterschiff legt ihr Rollen und Mission fest. Sobald alle Gäste bereit sind, startet der Host. **Solo starten** funktioniert auch offline.
 
-| Mutterschiff · die Crew trifft sich | Nexus · der Schwarm läuft in die Falle |
+| Nexus · der Schwarm läuft in die Falle | Deepfall · die Nacht bricht an |
 |---|---|
-| ![Zehn Piloten verteilen sich auf den Gang und die neun Räume rund um den Aufzug.](docs/media/unterdeck-crew.jpg) | ![Käfer greifen die Arena von zwei Seiten an. Ein Blitzturm trifft den ersten Angreifer am rechten Tor.](docs/media/nexus-angriff.jpg) |
-| **Deepfall · die Nacht bricht an** | **Die Brut · die Königin greift an** |
-| ![Eine Artillerie erscheint als grünes Hologramm neben der Basis. Zwei Ringe zeigen Reichweite und Mindestabstand.](docs/media/deepfall.jpg) | ![Die Brutkönigin erreicht in Nacht 15 die Basis. Geschütze und Flammenwerfer feuern.](docs/media/brut.jpg) |
+| ![Käfer greifen auf der Karte Fronten an. Das Feld liegt in einer Schlucht aus rotem Gestein.](docs/media/nexus-0-4-0.jpg) | ![Eine Artillerie erscheint als grünes Hologramm neben der Basis. Zwei Ringe zeigen Reichweite und Mindestabstand.](docs/media/deepfall.jpg) |
+| **PRISMA · Kristalle und Festung** | **Die Brut · die Königin greift an** |
+| ![Geschütze, Generatoren und Mauern stehen zwischen sechs Kristallvorkommen.](docs/media/prisma-basis-0-4-0.jpg) | ![Die Brutkönigin erreicht in Nacht 15 die Basis auf Deepfall. Die Abwehr feuert.](docs/media/brut-0-4-0.jpg) |
 
-## Changelog · v0.3.1
+## Changelog · v0.4.0
 
-Deepfall · Außenposten bis zur ersten Bossnacht
+Nexus neu, drei Welten
 
-- Die Brücke empfiehlt Deepfall zum Einstieg. Die 14 Frühfassungen stehen in einer eigenen Liste.
-- In der Dämmerung zeigen Spuren am Boden, aus welcher Richtung die Schwärme anrücken. Eine vorgelagerte Mauer kann den Säureschuss der Brutkönigin abfangen.
-- Ab Tag 3 fördern geschützte Bohrer an entfernten Erzfeldern alle 40 Sekunden ein Tiefenerz für 20 Energie. Der Preis für den Tagebau bleibt davon unberührt.
-- Ältere Spielstände bleiben ladbar. Im LAN brauchen alle Piloten und der Server Protokoll 79.
+- Zehn Tore: Durchbrüche aus eurer Schlucht kosten ab Welle 3 einen Teil eurer Wellenprämie. Wer abfängt, bekommt davon etwas ab.
+- Drei Fraktionen mit eigener Spielweise: Nekromanten erheben Diener, Chronomanten setzen Gegner zurück, Konstrukteure lassen Nachbartürme einander versorgen. Sie ersetzen die zehn bisherigen Fraktionen.
+- Frontier konzentriert sich auf Deepfall, Nexus und PRISMA. Die 14 Frühfassungen und die Galaktische Kampagne sind entfallen. Eure Profile, Forschung und Siege bleiben.
+- Neue Landschaften für Nexus und PRISMA, Farbe im Basaltland von Deepfall und ein neues Baumenü in PRISMA.
+- Ältere Spielstände bleiben ladbar. Im LAN brauchen alle Piloten und der Server Protokoll 80.
 
 [Alle Änderungen ansehen](https://dukynuky.github.io/frontier-releases/#neu)
